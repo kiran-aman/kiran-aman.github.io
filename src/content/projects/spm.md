@@ -5,7 +5,7 @@ date: Jun. 2025 -- Present
 tags: [Robotics, Mechanical Design, Control]
 thumbnail: /projects/spm/circle_rot.mp4
 hero:
-  - /projects/spm/spm_poster.png
+  - /projects/spm/spm_poster.jpg
   - - /projects/spm/off_center_rot.mp4
     - /projects/spm/hypocycloid.mp4
     - /projects/spm/circle_rot.mp4

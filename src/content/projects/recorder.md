@@ -55,7 +55,7 @@ Though ultimately useful, this adjustability across many subsystems meant that a
 </details>
 
 ![recorder_cad](/projects/recorder/recorder_cad.png)
-![recorder_build](/projects/recorder/recorder_build.png)
+![recorder_build](/projects/recorder/recorder_build.jpg)
 ![back_hole](/projects/recorder/back_hole.jpg)
 ![air](/projects/recorder/air.jpg)
 
