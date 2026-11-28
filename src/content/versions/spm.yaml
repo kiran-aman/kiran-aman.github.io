@@ -134,18 +134,18 @@ versions:
       images: [soon 1:1.9, /projects/spm/v3/spmv3_drivetrain_section.png]
       specs:
         Drive type: Direct drive
-        Backlash: "0.0° (projected 🤞)"
+        Backlash: "[no value yet*]"
         Reduction: 1:1
         Torque: 5.5 N·m continuous, 16 N·m peak
         Max speed: ~1800 rpm @ 48 V (this value is way higher than other limiting factors)
-      notes: "these are projected backlash/speed values (this prototype is not yet physically realized)"
+      notes: "* backlash should be greatly reduced or eliminated at the actuator level from direct-drive; backlash will be absolutely minimzed through the drivetrain through rigidty and alignment"
     platform:
       images: [soon]
       specs:
         Functionality: BNO085 IMU task-space feedback + SIP mounting
         Parameters: \[parameters still being optimized]
-        Slop: "~0.0000\" (projected 🤞)"
-      notes: "this is a projected slop value (this prototype is not yet physically realized)"
+        Slop: "[no value yet]*"
+      notes: "* slop in V2 was caused almost exclusively by 1. loose bearing-fastener fit and 2. lack of rigidity in drivetrain transmission, both of which are addressed in V3"
     manufacturing:
       images: [/projects/spm/v3/spmv3_pic.png]
       specs:
