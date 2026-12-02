@@ -1,5 +1,7 @@
 # kiran-aman.github.io
 
+developed with claude code
+
 Personal portfolio, built with [Astro](https://astro.build) and deployed to GitHub Pages
 by `.github/workflows/deploy.yml` on every push to `main`.
 

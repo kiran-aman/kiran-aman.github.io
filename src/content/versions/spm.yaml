@@ -83,7 +83,7 @@ versions:
     status: Presented at IROS 2026
     summary: Placeholder — one or two sentences on V2.
     improvements:
-      - greatly reduce tracking error (~15% -> 4.05% max error over the same trajectory)
+      - greatly reduce tracking error (~27° -> 7.3° max error over the same trajectory / 1.7° RMS yaw tracking error)
       - fix slop in drivetrain caused by unsupported spur gear shafts with long sleeve Delrin bushings
       - reduce slop at end effector joints with machined bearing spacers
       - close the loop on steppers and task-space feedback
